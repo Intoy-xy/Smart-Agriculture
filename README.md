@@ -6,9 +6,9 @@ Team 10’s Java console simulator tracks crop batches, supply requests, stock, 
 
 From the repository root in PowerShell, compile the four packages and start the team menu.
 
-```powershell
-javac --release 11 -d build (Get-ChildItem -Path app,ivan,jos,tranks -Filter '*.java').FullName
-java -cp build app.Main
+```CodeSpaces
+    javac --release 11 -d build app/*.java ivan/*.java jos/*.java tranks/*.java && java -cp build app.Main
+    java -cp build app.Main < sample-data/console-demo.txt
 ```
 
 | Main option | What it opens |
