@@ -1,5 +1,7 @@
 package ivan;
 
+import java.util.List;
+
 public class BatchCatalog {
    private BatchIdTree tree = new BatchIdTree();
    private BatchHistory history = new BatchHistory();
@@ -37,6 +39,18 @@ public class BatchCatalog {
    
    public CropBatch[] getHistory() {
       return history.toArray();
+   }
+
+   public void recordEvent(String batchId, String event) {
+      CropBatch batch = findBatch(batchId);
+      if (batch == null || event == null || event.isBlank()) {
+         throw new IllegalArgumentException("An existing batch and event are required.");
+      }
+      history.addEvent(batch, event);
+   }
+
+   public List<String> getEvents(String batchId) {
+      return history.getEvents(batchId);
    }
    
    public void listBatches() {
