@@ -1,0 +1,12 @@
+# compiled Java
+*.class
+build/
+
+# jGRASP files
+*.gpj
+*.jgr
+*.cpl
+
+# OS junk
+Thumbs.db
+.DS_Store
