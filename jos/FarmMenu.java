@@ -18,6 +18,10 @@ public final class FarmMenu {
         this.output = output;
     }
 
+    public Map<String, Integer> stockSnapshot() {
+        return farm.stockSnapshot();
+    }
+
     public static void main(String[] args) {
         FarmMenu menu = new FarmMenu(new Scanner(System.in), System.out);
         menu.run();

@@ -1,13 +1,18 @@
 package ivan;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class BatchHistory {
 
    private static class Node {
       CropBatch data;
+      String event;
       Node next;
       
-      Node(CropBatch data) {
+      Node(CropBatch data, String event) {
          this.data = data;
+         this.event = event;
          this.next = null;
       }
    }
@@ -19,8 +24,11 @@ public class BatchHistory {
    public void add(CropBatch batch) {
       if(batch == null)
          throw new IllegalArgumentException("Please provide a batch.");
-         
-      Node newNode = new Node(batch);
+      addEvent(batch, "Registered at plot " + batch.getPlotId());
+   }
+
+   void addEvent(CropBatch batch, String event) {
+      Node newNode = new Node(batch, event);
       
       if(head == null) {
          head = newNode;
@@ -31,6 +39,16 @@ public class BatchHistory {
          tail = newNode;
       }
       size++;
+   }
+
+   List<String> getEvents(String batchId) {
+      List<String> events = new ArrayList<>();
+      for (Node current = head; current != null; current = current.next) {
+         if (current.data.getId().equals(batchId)) {
+            events.add(current.event);
+         }
+      }
+      return events;
    }
    
    public int size() {

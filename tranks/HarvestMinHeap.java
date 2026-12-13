@@ -55,6 +55,11 @@ public class HarvestMinHeap {
         return heap.size();
     }
 
+    // Sort a copy in the records menu so the pending harvest heap keeps its order.
+    public HarvestJob[] snapshot() {
+        return heap.toArray(new HarvestJob[0]);
+    }
+
     public boolean isEmpty() {
         return heap.isEmpty();
     }
