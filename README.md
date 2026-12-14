@@ -8,7 +8,7 @@ From the repository CodeSpace.
 
 ```CodeSpaces
     javac --release 11 -d build app/*.java ivan/*.java jos/*.java tranks/*.java
-    java -cp build app.Main < sample-data/console-demo.txt
+    java -cp build app.Main
 ```
 
 | Main option | What it opens |

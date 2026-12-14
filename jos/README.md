@@ -7,7 +7,7 @@ This is the farm operations menu for Team 10’s Smart Agriculture simulator. It
 From the folder containing `jos`, use PowerShell with JDK 11 or later.
 
 ```powershell
-javac --release 11 -d /tmp/team10-jos jos/*.java
+java -cp build jos.FarmMenu
 java -cp /tmp/team10-jos jos.FarmMenu
 ```
 
