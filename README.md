@@ -7,7 +7,7 @@ Team 10’s Java console simulator tracks crop batches, supply requests, stock, 
 From the repository CodeSpace.
 
 ```CodeSpaces
-    javac --release 11 -d build app/*.java ivan/*.java jos/*.java tranks/*.java && java -cp build app.Main
+    javac --release 11 -d build app/*.java ivan/*.java jos/*.java tranks/*.java
     java -cp build app.Main < sample-data/console-demo.txt
 ```
 
