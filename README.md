@@ -4,7 +4,7 @@ Team 10’s Java console simulator tracks crop batches, supply requests, stock, 
 
 ## Run the console
 
-From the repository root in PowerShell, compile the four packages and start the team menu.
+From the repository CodeSpace.
 
 ```CodeSpaces
     javac --release 11 -d build app/*.java ivan/*.java jos/*.java tranks/*.java && java -cp build app.Main
