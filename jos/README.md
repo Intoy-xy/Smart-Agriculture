@@ -7,9 +7,8 @@ This is the farm operations menu for Team 10’s Smart Agriculture simulator. It
 From the folder containing `jos`, use PowerShell with JDK 11 or later.
 
 ```powershell
-javac --release 11 -d build (Get-ChildItem -Path jos -Filter '*.java').FullName
-java -cp build jos.FarmMenu
-java -cp build jos.FarmOperationsTest
+javac --release 11 -d /tmp/team10-jos jos/*.java
+java -cp /tmp/team10-jos jos.FarmMenu
 ```
 
 The menu starts with empty queues and stock. Tasks, requests, and stock stay in memory for the session. Processing a supply request removes it from the waiting queue. Use the stock menu to record a separate stock adjustment.
